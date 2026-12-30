@@ -1,0 +1,3 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>店門口的叫號畫面</title>
+<!-- 製作：EmilyDuet（YouTube）　授權：CC BY-NC 4.0 --><link rel="stylesheet" href="shop.css"></head><body><div id="d"></div>
+<script type="module">import{createDoor as t}from"./wait.js";let e=0,a=0;const n=t(document.getElementById("d"),{qr:"qr.png"});async function r(){try{const t=await(await fetch(`/api/state?rev=${e}`)).json();a=0,t.rev!==e&&t.shop&&(e=t.rev,n.draw(t)),n.link(!0)}catch{++a>2&&n.link(!1)}}await r(),setInterval(r,1500),setInterval(()=>{e=0},3e4);</script></body></html>

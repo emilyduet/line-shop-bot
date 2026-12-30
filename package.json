@@ -1,0 +1,10 @@
+{
+  "name": "line-shop-bot",
+  "version": "1.0.0",
+  "description": "給一般店家用的 LINE 機器人：只改一個菜單檔。製作：EmilyDuet",
+  "type": "module",
+  "private": true,
+  "license": "CC-BY-NC-4.0",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs 早餐店" }
+}
